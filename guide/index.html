@@ -540,6 +540,15 @@ footer.page-footer{
       <h3>Finding songs</h3>
       <p>Library's search box matches title and artist. Use the energy and difficulty filters to narrow the list further — handy when you're building a setlist and want, say, only your highest-energy songs.</p>
 
+      <h3>Deleting, and the faster ways to reach it</h3>
+      <p>Every list in SureNotes — songs, setlists, shows, and the sets inside a show — offers the same three routes to its actions, so you can use whichever you remember:</p>
+      <ul class="plain">
+        <li><strong>Edit</strong> at the top of the list reveals delete controls on every row. The visible route, and the one to fall back on.</li>
+        <li><strong>Swipe a row from the right</strong> to delete it.</li>
+        <li><strong>Long-press a row</strong> for a menu naming the actions in words. This is also the comfortable route if you use a trackpad or Magic Keyboard, where a right-click opens it.</li>
+      </ul>
+      <p>Deleting a song that appears in a setlist always asks first, whichever route you take, and tells you which setlists it's in.</p>
+
       <h3>Library Cleanup</h3>
       <span class="loc path">Settings → Library Cleanup</span>
       <p>A reviewable list, not an automatic sweep — nothing changes until you confirm each item individually:</p>
@@ -585,11 +594,18 @@ footer.page-footer{
       <ul class="plain">
         <li>Freehand ink, highlighter, and eraser</li>
         <li>Move tool, to reposition something you've already placed</li>
-        <li>Text annotations</li>
+        <li>Text annotations — type or write them in with a Pencil using Scribble</li>
         <li>Stamps, shapes, and arrows — with resize and rotate</li>
         <li>Undo and redo</li>
       </ul>
       <p>See <a href="#pencil">Apple Pencil</a> for gesture shortcuts (squeeze, double-tap) that speed up switching tools while annotating with a Pencil specifically.</p>
+
+      <h4>Drawing with a finger, and scrolling while you do</h4>
+      <p>You don't need a Pencil to mark up a chart. While a drawing tool is selected, <strong>one finger draws</strong> and <strong>two fingers scroll</strong> the chart. Starting a stroke and then putting a second finger down abandons that stroke rather than leaving a stray mark, so changing your mind mid-gesture costs nothing.</p>
+      <p>The eraser removes a mark the moment you touch it, rather than waiting until you leave annotation mode.</p>
+
+      <h4>Changing text you've already placed</h4>
+      <p>Switch to the <strong>Move</strong> tool and tap a text mark to select it; the banner then offers <strong>Edit Text</strong>. Double-tapping the mark does the same thing, for anyone who prefers the gesture — but you never have to know the gesture exists to reach the feature.</p>
 
       <h4>Saved annotation presets <span class="badge pro">Pro</span></h4>
       <span class="loc path">Reader's annotate menu → Presets</span>
@@ -657,6 +673,8 @@ footer.page-footer{
       <h2>Apple Pencil</h2>
       <p class="section-intro">SureNotes recognizes Apple Pencil's pressure, tilt, and gesture input wherever annotation is available — Reader and Performance Mode, on PDF and ChordPro charts alike.</p>
 
+      <p>Ink follows the pen rather than trailing behind it: SureNotes collects every sample the Pencil reports, including the ones iOS batches up between screen refreshes and the ones it predicts slightly ahead of your hand, and curves the stroke between them instead of joining them with straight lines. Handwriting looks like handwriting, not a chain of tiny segments. Nothing about what gets saved changes — marks you made before this render better too.</p>
+
       <div class="table-wrap">
         <table>
           <tr><th>Gesture</th><th>What it does</th><th>Tier</th></tr>
@@ -687,6 +705,16 @@ footer.page-footer{
       <p>When you attach a setlist to a show, SureNotes freezes a snapshot of it at that moment — the <strong>song order</strong>, plus each song's key details (key, tempo, capo, and a few other fields) exactly as they stood right then. If you edit the source setlist afterward — reorder it, add a song, reuse it for a different gig — an already-attached show is <strong>not</strong> retroactively changed. This is deliberate: a show you already played, or are about to play, shouldn't silently shift under you because a setlist got reused or edited elsewhere later.</p>
 
       <div class="note"><strong>"Locked in" is about song order, not chart content.</strong> A show's charts aren't a separate copy — they're the same charts in your Library. Any annotation, highlight, or edit you make in Reader shows up in the show too, on purpose, so a last-minute fix or a marked-up cue reaches the stage without any extra step. Only the song order and the metadata above are actually frozen.</div>
+
+      <h3>Updating a set from its setlist</h3>
+      <p>Freezing is right until the set genuinely changes the week of a gig. When that happens you don't have to choose between playing a stale set and rebuilding the show: <strong>swipe a set from the left</strong> and choose <strong>Update from Setlist</strong>, or long-press the set and pick it from the menu. The set is rebuilt from the setlist as it stands now, <em>in place</em> — it keeps its position in the running order, and the break timings around it are untouched. Only that one set changes; the others are left alone.</p>
+      <p>You don't have to remember that a setlist moved on, either. When a set no longer matches the setlist it came from, the set says so on the show screen — <strong>“Setlist has changed — update this set”</strong> — and you can update straight from that line. The notice clears once you do.</p>
+      <div class="note"><strong>Editing a song is not a setlist change.</strong> The notice appears when the <em>setlist</em> changed: a song added, removed or reordered, or a break renamed. Changing a song's key or tempo in your Library doesn't raise it, because a frozen set is meant to still say what you rehearsed.</div>
+      <p>Once a set has been updated at least once, its row names the revision — <strong>Set 1 · Revision 2</strong> — along with when it was refreshed, so you can tell at a glance whether you're looking at the version the band rehearsed. A set that has never been updated stays plain <strong>Set 1</strong>; a revision number that is always there stops being read.</p>
+      <p>If the setlist a set came from has since been deleted, Update is unavailable. The frozen copy is then the only record of what was played, and rebuilding it from nothing would destroy exactly that.</p>
+
+      <h3>Changing a show's sets</h3>
+      <p>Tap <strong>Edit</strong> on a show to remove sets, the same way you edit any other list in the app; with more than one set attached, <strong>Reorder Sets</strong> gives you a full-width screen for dragging them into order rather than cramped controls on each row. A swipe from the right deletes a set, and long-pressing one offers the same actions by name.</p>
 
       <h3>Preflight &amp; Show Health</h3>
       <p>Before a show, SureNotes can check that everything it needs is actually in place and available offline — no depending on a venue's Wi-Fi. Reach this from Show Detail; the checks available depend on your tier, but they're all reached through the same screen.</p>
