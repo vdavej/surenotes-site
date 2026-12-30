@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>SureNotes User Guide</title>
 <style>
 @font-face {
@@ -229,8 +230,6 @@ main{padding:56px 48px 120px; min-width:0;}
   font-family:var(--font-mono); font-weight:600; font-size:0.72rem; letter-spacing:0.03em;
   padding:3px 9px; border-radius:99px; white-space:nowrap;
 }
-.badge.starter{background:var(--starter-bg); color:var(--starter-fg);}
-.badge.pro{background:var(--pro-bg); color:var(--pro-fg);}
 .badge.band{background:var(--band-bg); color:var(--band-fg);}
 
 section.guide-section{
@@ -406,19 +405,25 @@ footer.page-footer{
         </ul>
       </div>
       <div class="nav-group">
+        <p class="nav-group-title">Playing with others</p>
+        <ul>
+          <li><a href="#bands">Bands</a></li>
+          <li><a href="#band-marks">Band Marks &amp; Your Own</a></li>
+          <li><a href="#leaving">Leaving or Handing On a Band</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
         <p class="nav-group-title">Your data</p>
         <ul>
           <li><a href="#backup">Backup &amp; Restore</a></li>
-          <li><a href="#bands">Bands</a></li>
         </ul>
       </div>
       <div class="nav-group">
         <p class="nav-group-title">Reference</p>
         <ul>
           <li><a href="#settings">Settings Index</a></li>
-          <li><a href="#plans">Plans &amp; Pricing</a></li>
+          <li><a href="#tips">Free, with Tips</a></li>
           <li><a href="#troubleshooting">Troubleshooting &amp; FAQ</a></li>
-          <li><a href="#whats-next">What's Next</a></li>
         </ul>
       </div>
     </nav>
@@ -459,12 +464,6 @@ footer.page-footer{
 
       <p class="hero-cta"><strong>That's the whole app.</strong> <a class="btn btn-amber" href="#library">Start with your Library →</a></p>
 
-      <div class="legend">
-        <span>Tier key used throughout this guide:</span>
-        <span class="badge starter">Starter</span>
-        <span class="badge pro">Pro</span>
-        <span class="badge band">Band — coming soon</span>
-      </div>
     </div>
 
     <section class="guide-section" id="welcome">
@@ -474,11 +473,11 @@ footer.page-footer{
 
       <p>SureNotes is built around one job: getting your band's charts, setlists, and show information onto an iPad, and keeping them reliable enough to trust on stage. Everything else — annotation tools, transposition, autoscroll, a Bluetooth pedal — exists to serve that one job.</p>
 
-      <h3>Local-first, on purpose</h3>
-      <p>Your library lives on your iPad first. SureNotes uses Apple's iCloud to sync your own data across your own devices, but it does not depend on a server SureNotes runs — there's no account to lose access to, and no outage on our end that can take your charts away mid-show. The tradeoff: <strong>SureNotes is the only copy of your data unless you make one yourself.</strong> Export a backup regularly — see <a href="#backup">Backup &amp; Restore</a>.</p>
+      <h3>Your music lives on your iPad</h3>
+      <p>Your library lives on your iPad, so it's there with no signal. If you're signed in to iCloud, it also syncs to your other iPads through your own iCloud account. There's no SureNotes server and no SureNotes account to lose access to. Syncing copies deletions too, so <strong>it isn't a backup.</strong> Export one regularly — see <a href="#backup">Backup &amp; Restore</a>.</p>
 
-      <h3>Nothing you already have disappears</h3>
-      <p>Starter's limits (see <a href="#plans">Plans &amp; Pricing</a>) stop you from <em>creating more</em> past a 13th song or a 2nd band — and nothing you've already built is ever deleted or hidden, even if you go over. If a Pro subscription ends and you're over the limit, you get a full 30-day grace period first, and only after that does editing and Show Performance Mode pause until you're back under it or Pro is restored.</p>
+      <h3>Everyone gets the whole app</h3>
+      <p>SureNotes is free: no plans, no song limit, no ads. Tips are optional and unlock nothing — see <a href="#tips">Free, with Tips</a>.</p>
 
       <h3>The musician stays in control</h3>
       <p>SureNotes will warn you — about a missing chart, an unbalanced setlist, a song with no key set — but it will never rearrange your setlist or change your data for you. Every cleanup, merge, or bulk change asks for confirmation first.</p>
@@ -497,12 +496,12 @@ footer.page-footer{
           <tr><td><strong>Shows</strong></td><td>Attach a setlist to a real gig date. A show freezes its own copy of the setlist, so later edits to the source setlist don't retroactively change a show you already played.</td></tr>
           <tr><td><strong>Reader</strong></td><td>Open, view, and mark up any chart, one song at a time, outside of a live show.</td></tr>
           <tr><td><strong>Performance Mode</strong></td><td>The on-stage screen — full-screen charts, pace tracking, and everything you'd use hands-free while playing.</td></tr>
-          <tr><td><strong>Settings</strong></td><td>Bands, backup, plan, and every preference described in this guide.</td></tr>
+          <tr><td><strong>Settings</strong></td><td>Bands, backup, tips, and every preference described in this guide.</td></tr>
         </table>
       </div>
 
       <h3>Bands: your data, kept separate</h3>
-      <p>A <strong>band</strong> in SureNotes is a private container for one project's songs, setlists, and shows — useful if you play in more than one group and don't want their libraries mixing. Add, rename, switch, or delete a band from <span class="loc path">Settings → Current Band</span>. Starter includes one band; see <a href="#plans">Plans &amp; Pricing</a> for more. <em>Today, a band is single-user</em> — see <a href="#bands">Bands</a> for what that means and what's changing.</p>
+      <p>A <strong>band</strong> in SureNotes holds one project's songs, setlists, and shows, so the groups you play in don't mix. Add, rename, switch, or delete a band from <span class="loc path">Settings → Current Band</span>. A band is private to you until you share it — see <a href="#bands">Bands</a>.</p>
 
       <div class="tip"><strong>Where to start:</strong> add a few songs in <a href="#library">Library</a>, build a <a href="#setlists">setlist</a>, then open <a href="#performance-mode">Performance Mode</a> to see how it feels on stage — before your first real gig, not during it.</div>
     </section>
@@ -516,29 +515,38 @@ footer.page-footer{
       <p>From Library, tap the Add (+) button and choose <strong>Import File</strong>. You can import a PDF, an image (photo of a chart), a plain-text file, or a ChordPro file. Pick <strong>Scan Document</strong> instead of a file to photograph a paper chart directly — SureNotes uses Apple's built-in document scanner to detect the page edges, correct the perspective, and let you review each page (keep, retake, or delete) before it's added as a normal PDF chart, ready for annotation and bookmarks like any other.</p>
       <p>You can also import an audio file as a song's backing track.</p>
 
-      <h3>Bulk-importing charts <span class="badge pro">Pro</span></h3>
+      <h3>Updating a chart you've already marked up</h3>
+      <p>Edited a chart in another app? Import the new file into the same song. If the song already has charts, SureNotes asks what the file is:</p>
+      <ul class="plain">
+        <li><strong>Update — keep marks</strong> swaps in the new version and moves your marks, bookmarks and repeat links along with the music.</li>
+        <li><strong>Replace — start fresh</strong> removes the old chart and its marks.</li>
+        <li><strong>Add as a separate chart</strong> keeps both.</li>
+      </ul>
+      <p>After an update, SureNotes reminds you to check your marks and offers <strong>Undo Update</strong>. Anything whose place in the music has gone is set aside for you to place again, never deleted. Marks on ChordPro charts, text charts, and PDFs exported from music software follow the music. On a scan or photo, marks keep the same spot on the page, and <strong>Compare</strong> lets you slide them into place.</p>
+
+      <h3>Bulk-importing charts</h3>
       <p>If you have a folder of charts to bring in at once, three tools handle different situations:</p>
 
       <div class="feature">
-        <div class="feature-head"><h4>Import Multiple Charts…</h4><span class="badge pro">Pro</span></div>
+        <div class="feature-head"><h4>Import Multiple Charts…</h4></div>
         <span class="loc path">Library → Add (+) → Import Multiple Charts…</span>
         <p>Pick several chart files at once. Each one becomes its own new song, named from its filename by default — the fast path for "I have a folder of charts, get them all in." If a file's name looks like it matches a song you already have, SureNotes flags it and offers to add it as another chart on that existing song instead, with one-tap options to add it anyway as a new song, replace a matching chart, or skip that file. Nothing is added until you review and confirm the whole batch.</p>
       </div>
 
       <div class="feature">
-        <div class="feature-head"><h4>Bulk Import Songs (CSV)</h4><span class="badge pro">Pro</span></div>
+        <div class="feature-head"><h4>Bulk Import Songs (CSV)</h4></div>
         <span class="loc path">Settings → Bulk Import Songs</span>
         <p>Download a blank spreadsheet template, fill in one row per song (title, artist, key, tempo, and the rest of a song's details), then import it to create many songs at once without attaching chart files. If a row's title and artist match a song you already have, you'll choose per row whether to keep the existing song, update it with the spreadsheet's values, or replace it outright.</p>
       </div>
 
       <div class="feature">
-        <div class="feature-head"><h4>Bulk Attach Charts</h4><span class="badge pro">Pro</span></div>
+        <div class="feature-head"><h4>Bulk Attach Charts</h4></div>
         <span class="loc path">Settings → Bulk Attach Charts</span>
         <p>The other direction from "Import Multiple Charts" — use this when the songs already exist in your library and you just need to attach files to them. Pick multiple chart files; SureNotes suggests a matching song for each by filename, and you review and correct every match before anything attaches.</p>
       </div>
 
       <h3>Finding songs</h3>
-      <p>Library's search box matches title and artist. Use the energy and difficulty filters to narrow the list further — handy when you're building a setlist and want, say, only your highest-energy songs.</p>
+      <p>Library's search box matches title and artist, and you can sort by either. For anything more, <strong>Advanced Search</strong> narrows by genre, tags, key, energy, difficulty, rehearsal status, charts, backing tracks, and when you last performed the song. It can also find songs where a detail is <strong>Not set</strong>, which is handy for filling gaps.</p>
 
       <h3>Deleting, and the faster ways to reach it</h3>
       <p>Every list in SureNotes — songs, setlists, shows, and the sets inside a show — offers the same three routes to its actions, so you can use whichever you remember:</p>
@@ -589,30 +597,34 @@ footer.page-footer{
       <h3>Cropping</h3>
       <p>Crop a PDF or image per orientation — SureNotes remembers a separate crop for portrait and landscape on each file, so rotating your iPad doesn't undo work you already did.</p>
 
-      <h3>Annotation tools</h3>
-      <p>A full freehand annotation toolkit is available on PDF and image charts:</p>
+      <h3>Marking up a chart</h3>
+      <p>The quickest way: <strong>long-press the chart where you want the mark.</strong> A menu opens with pen, highlighter, symbol, text and shape, and the mark lands where you pressed. Your favorite and recent marks sit at the top, ready in one tap. Everything is also in the <span class="loc path">Annotate</span> menu.</p>
       <ul class="plain">
-        <li>Freehand ink, highlighter, and eraser</li>
-        <li>Move tool, to reposition something you've already placed</li>
-        <li>Text annotations — type or write them in with a Pencil using Scribble</li>
-        <li>Stamps, shapes, and arrows — with resize and rotate</li>
-        <li>Undo and redo</li>
+        <li><strong>Move</strong> a mark by dragging it.</li>
+        <li><strong>Resize, turn or stretch</strong> it by tapping it once and using the handles. Lines and arrows have a handle on each end.</li>
+        <li><strong>Change its color, thickness, size or words</strong> by long-pressing the mark itself. You can also duplicate or delete it there.</li>
+        <li><strong>Undo</strong> appears for a few seconds after each change, and stays in the Annotate menu.</li>
       </ul>
-      <p>See <a href="#pencil">Apple Pencil</a> for gesture shortcuts (squeeze, double-tap) that speed up switching tools while annotating with a Pencil specifically.</p>
+      <p>Shapes help you draw neatly: lines and arrows snap straight or to 45°, and near-circles and near-squares become true ones. Text can be Standard, Rounded or Handwritten, with bold and italic.</p>
 
       <h4>Drawing with a finger, and scrolling while you do</h4>
-      <p>You don't need a Pencil to mark up a chart. While a drawing tool is selected, <strong>one finger draws</strong> and <strong>two fingers scroll</strong> the chart. Starting a stroke and then putting a second finger down abandons that stroke rather than leaving a stray mark, so changing your mind mid-gesture costs nothing.</p>
-      <p>The eraser removes a mark the moment you touch it, rather than waiting until you leave annotation mode.</p>
+      <p>You don't need a Pencil. While a tool is selected, <strong>one finger uses the tool</strong> and <strong>two fingers scroll</strong> the chart.</p>
 
-      <h4>Changing text you've already placed</h4>
-      <p>Switch to the <strong>Move</strong> tool and tap a text mark to select it; the banner then offers <strong>Edit Text</strong>. Double-tapping the mark does the same thing, for anyone who prefers the gesture — but you never have to know the gesture exists to reach the feature.</p>
+      <h4>Working with several marks</h4>
+      <span class="loc path">Annotate → Select Marks</span>
+      <p>Draw a loop around marks, or tap them one by one, then move, recolor, copy or delete them together. To paste, long-press the spot you want.</p>
 
-      <h4>Saved annotation presets <span class="badge pro">Pro</span></h4>
-      <span class="loc path">Reader's annotate menu → Presets</span>
-      <p>Save a tool, color, and thickness combination under a name for one-tap reselection later — <strong>Save Current Style…</strong> to create one, <strong>Manage Presets…</strong> to edit or remove existing ones. Up to 8 presets.</p>
+      <h4>Finding and recovering marks</h4>
+      <ul class="plain">
+        <li><strong>Marks on This Chart</strong> lists every mark in reading order. Tap one to go to it.</li>
+        <li><strong>Recently Deleted</strong> keeps deleted marks for 30 days, so you can put them back.</li>
+      </ul>
 
-      <h4>Custom stamps <span class="badge pro">Pro</span></h4>
-      <p>Add your own text or emoji stamps (no image upload) via <strong>Add Custom Stamp…</strong> in the stamp picker — up to 12, shown in their own section above the built-in stamp set.</p>
+      <h4>Presets and custom stamps</h4>
+      <p>Save a tool, color, and thickness under a name with <strong>Save Current Style…</strong> (up to 8), and add your own text or emoji stamps with <strong>Add Custom Stamp…</strong> (up to 12).</p>
+
+      <h4>Sharing a chart with its marks</h4>
+      <p><strong>Export PDF with Marks…</strong> in the Share menu draws your marks into the PDF, for printing or for someone who doesn't use SureNotes.</p>
 
       <h3>Bookmarks</h3>
       <span class="loc path">Bookmarks — Reader and Performance Mode</span>
@@ -636,6 +648,9 @@ footer.page-footer{
 
       <p>Import or paste a ChordPro file the same way as any other chart. SureNotes parses it and renders chords above lyrics; you can always view and edit the original source text.</p>
 
+      <h3>Editing a chart</h3>
+      <p><strong>Edit Chart</strong> opens the text full screen. The bar above the keyboard inserts sections, chords, notes, repeats, song details, and blank tab or chord-grid templates, so you don't need to know ChordPro's codes. If something looks wrong, such as a tab section with no end, a quiet line at the top points to it.</p>
+
       <h3>Transposition and key</h3>
       <ul class="plain">
         <li>SureNotes keeps the song's <strong>original key</strong> and your chosen <strong>performance key</strong> as separate, independent values — transposing for one gig doesn't touch what's saved for next time.</li>
@@ -645,46 +660,38 @@ footer.page-footer{
       </ul>
 
       <h3>Layout and formatting</h3>
-      <div class="table-wrap">
-        <table>
-          <tr><th>Control</th><th>Tier</th></tr>
-          <tr><td>One-column layout, font size</td><td><span class="badge starter">Starter</span></td></tr>
-          <tr><td>Two-column layout</td><td><span class="badge pro">Pro</span></td></tr>
-          <tr><td>Hide chords / hide lyrics</td><td><span class="badge pro">Pro</span></td></tr>
-          <tr><td>Bold Chords, Bold Lyrics, Bold Section Headings</td><td><span class="badge pro">Pro</span></td></tr>
-          <tr><td>Transposing-instrument display (e.g. B♭ trumpet)</td><td><span class="badge pro">Pro</span> — <span class="loc path">Settings → Transposing Instrument</span></td></tr>
-        </table>
-      </div>
-      <p>All of these live in Reader's Appearance menu on a ChordPro chart, and are remembered per song. Two-column layout automatically keeps tab notation full-width instead of squeezing it into a narrow column, since tab depends on precise horizontal alignment that a narrow column would wrap or shrink into illegibility.</p>
-
-      <h3>Semantic annotations</h3>
-      <p>Beyond freehand Pencil ink (see <a href="#reader">Reader</a>), ChordPro charts support annotations that understand the chart's structure — a text note or highlight stays attached to the specific lyric line or chord you put it on, even after you transpose, change the capo, or resize the font, which freehand ink on top of reflowing text can't guarantee.</p>
       <ul class="plain">
-        <li><strong>Text notes</strong>, anchored to a lyric line or chord <span class="badge starter">Starter</span></li>
-        <li><strong>Highlight a line, circle or arrow a chord</strong>, and saved short-cue presets like WATCH, STOP, 2x, SOLO <span class="badge pro">Pro</span></li>
+        <li>One or two columns</li>
+        <li>Font size, or <strong>Fit to Width</strong> to size the text to the screen</li>
+        <li>Hide chords or hide lyrics</li>
+        <li>Bold chords, lyrics or section headings</li>
+        <li>Transposing-instrument display, such as B♭ trumpet, in <span class="loc path">Settings → Transposing Instrument</span></li>
       </ul>
+      <p>The layout controls are in Reader's Appearance menu on a ChordPro chart, and are remembered per song. Two-column layout automatically keeps tab notation full-width instead of squeezing it into a narrow column, since tab depends on precise horizontal alignment that a narrow column would wrap or shrink into illegibility.</p>
 
-      <h3>Exporting to PDF <span class="badge pro">Pro</span></h3>
-      <p>Export any ChordPro chart, in either column layout, to a paginated PDF. Because the font size that reads best for scrolling on-screen isn't always right for a fixed printed page, PDF export uses its own separate font-size setting — decoupled from the on-screen size, defaulting to match it the first time you export. As you adjust the export font size, a live preview shows the actual paginated pages it will produce, accounting for whatever hide-chords, hide-lyrics, column, and bold settings are active. A one-tap <strong>Fit to N pages</strong> action finds the largest font size that still keeps the chart within a page count you choose (most often one page). You can also place a <code>{new_page}</code> (or <code>{np}</code>) directive in the chart's source to force a page break at a specific point.</p>
+      <h3>Marks that follow the music</h3>
+      <p>Long-press a line on a ChordPro chart and the menu also offers marks tied to that line: a note, a cue like WATCH or STOP, a highlight, or a circle or arrow on a chord. They stay with their line or chord when you transpose, change the capo, or change the font size. Marks you draw freely remember their line too.</p>
+
+      <h3>Exporting to PDF</h3>
+      <p>Export any ChordPro chart, in either column layout, to a paginated PDF. Because the font size that reads best for scrolling on-screen isn't always right for a fixed printed page, PDF export uses its own separate font-size setting — decoupled from the on-screen size, defaulting to match it the first time you export. As you adjust the export font size, a live preview shows the actual paginated pages it will produce, accounting for whatever hide-chords, hide-lyrics, column, and bold settings are active. A one-tap <strong>Fit to N pages</strong> action finds the largest font size that still keeps the chart within a page count you choose (most often one page). You can also place a <code>{new_page}</code> (or <code>{np}</code>) directive in the chart's source to force a page break at a specific point. To get the chart back out as text, use <strong>Export as ChordPro File…</strong> in the Share menu.</p>
     </section>
 
     <section class="guide-section" id="pencil">
       <p class="section-kicker">Your music</p>
       <h2>Apple Pencil</h2>
-      <p class="section-intro">SureNotes recognizes Apple Pencil's pressure, tilt, and gesture input wherever annotation is available — Reader and Performance Mode, on PDF and ChordPro charts alike.</p>
+      <p class="section-intro">SureNotes recognizes Apple Pencil's pressure, tilt, and gesture input wherever you can mark up a chart.</p>
 
-      <p>Ink follows the pen rather than trailing behind it: SureNotes collects every sample the Pencil reports, including the ones iOS batches up between screen refreshes and the ones it predicts slightly ahead of your hand, and curves the stroke between them instead of joining them with straight lines. Handwriting looks like handwriting, not a chain of tiny segments. Nothing about what gets saved changes — marks you made before this render better too.</p>
+      <p>Ink follows the pen rather than trailing behind it: SureNotes collects every sample the Pencil reports, including the ones iOS batches up between screen refreshes and the ones it predicts slightly ahead of your hand, and curves the stroke between them instead of joining them with straight lines. Handwriting looks like handwriting, not a chain of tiny segments.</p>
 
       <div class="table-wrap">
         <table>
-          <tr><th>Gesture</th><th>What it does</th><th>Tier</th></tr>
-          <tr><td>Press harder / tilt more</td><td>Widens the next stroke you draw</td><td><span class="badge starter">Starter</span></td></tr>
-          <tr><td>Squeeze <span class="path">(Pencil Pro / 2nd gen)</span></td><td>Opens a quick tool picker — pen, highlighter, eraser, move, symbol, text, shape</td><td><span class="badge starter">Starter</span></td></tr>
-          <tr><td>Double-tap</td><td>Toggles between your last-used tool and the eraser</td><td><span class="badge starter">Starter</span></td></tr>
+          <tr><th>Gesture</th><th>What it does</th></tr>
+          <tr><td>Press harder / tilt more</td><td>Widens the next stroke you draw</td></tr>
+          <tr><td>Squeeze <span class="path">(Pencil Pro / 2nd gen)</span></td><td>Opens a quick tool picker — pen, highlighter, eraser, symbol, text, shape</td></tr>
+          <tr><td>Double-tap</td><td>Toggles between your last-used tool and the eraser</td></tr>
         </table>
       </div>
       <p>Finger touches never trigger these gestures or affect stroke width, and SureNotes gives priority to whichever touch — Pencil or finger — actually landed first, so an incidental palm touch while you're drawing doesn't interrupt the stroke.</p>
-      <p>Saved presets and custom stamps (both Pro) are covered under <a href="#reader">Reader</a>; shape drawing on Pro also snaps lines and arrows to clean 15° angles and squares/circles to true proportions as you draw them.</p>
     </section>
 
     <section class="guide-section" id="setlists">
@@ -717,19 +724,16 @@ footer.page-footer{
       <p>Tap <strong>Edit</strong> on a show to remove sets, the same way you edit any other list in the app; with more than one set attached, <strong>Reorder Sets</strong> gives you a full-width screen for dragging them into order rather than cramped controls on each row. A swipe from the right deletes a set, and long-pressing one offers the same actions by name.</p>
 
       <h3>Preflight &amp; Show Health</h3>
-      <p>Before a show, SureNotes can check that everything it needs is actually in place and available offline — no depending on a venue's Wi-Fi. Reach this from Show Detail; the checks available depend on your tier, but they're all reached through the same screen.</p>
-      <div class="table-wrap">
-        <table>
-          <tr><th></th><th><span class="badge starter">Starter</span></th><th><span class="badge pro">Pro</span> adds</th></tr>
-          <tr><td>File readiness</td><td>Every song has a chart; all chart and backing-track files are downloaded locally; no broken references; enough storage; show can run fully offline</td><td>&mdash;</td></tr>
-          <tr><td>Show-level insight</td><td>Basic duration warning</td><td>Over/under target with detail, energy-flow visualization, repeated tuning/capo-change warnings, consecutive-same-vocalist warnings, missing BPM/key/duration, unresolved My Part assignments, low-rated or not-ready songs, unverified backing tracks</td></tr>
-        </table>
-      </div>
+      <p>Before a show, SureNotes can check that everything it needs is actually in place and available offline — no depending on a venue's Wi-Fi. Open it from the show's own screen.</p>
+      <ul class="plain">
+        <li><strong>Files:</strong> every song has a chart, everything is downloaded to this iPad, nothing is broken, and there's enough storage.</li>
+        <li><strong>The set:</strong> time over or under target, energy flow, repeated tuning or capo changes, the same singer several songs running, missing tempo, key or length, songs rated low or not ready, and parts nobody has a chart for.</li>
+      </ul>
       <p>Results show as <strong>Show Ready</strong>, <strong>Warnings</strong>, or <strong>Blocking Issues</strong>, each with a way to open and resolve the specific problem, then re-run the check. Show Health only ever informs — it never rearranges your setlist for you.</p>
 
       <h3>Calendar &amp; export</h3>
       <p>Add a show to your device calendar with one-way export (editing the show afterward doesn't push updates back to the calendar entry). Export or print the setlist and show information as a simple PDF or plain text via the iOS Share Sheet, or copy it to the clipboard — song order, key, duration, BPM, optional/backup indication, and set/show totals are included by default.</p>
-      <p><span class="badge pro">Pro</span> adds selectable columns, your band's logo, stage and song notes, custom headers and footers, saved export templates, CSV export, and fully branded PDF output.</p>
+      <p>You can also choose the columns, and add your band's logo, stage and song notes, and custom headers and footers. Save the result as a template, or export to CSV for a spreadsheet.</p>
     </section>
 
     <section class="guide-section" id="performance-mode">
@@ -747,20 +751,21 @@ footer.page-footer{
       <h3>Quick Song</h3>
       <p>Search your whole library and open a song that isn't in tonight's show, without disturbing the show itself.</p>
       <ul class="plain">
-        <li><span class="badge starter">Starter</span> — open any song temporarily, then return exactly to where you were in the show. Nothing about the show's running order is changed. This still works even inside a read-only preserved show.</li>
-        <li><span class="badge pro">Pro</span> — insert the song into the running order after your current song, with the rest of the show's timing recalculated automatically; optionally save that revised order for good once the show's over; mark an inserted song as a request, feeding a per-band <strong>Recently Requested</strong> list (alongside a <strong>Recently Played</strong> list) that the whole band can see, not just whoever's holding the iPad. Both lists' retention window is adjustable in <span class="loc path">Settings → Quick Song</span> (1–24 months, default 3).</li>
+        <li><strong>Play it once</strong> — open any song temporarily, then return exactly to where you were in the show. Nothing about the show's running order is changed. This still works even inside a read-only preserved show.</li>
+        <li><strong>Add it to the set</strong> — insert the song into the running order after your current song, with the rest of the show's timing recalculated automatically; optionally save that revised order for good once the show's over; mark an inserted song as a request, feeding a per-band <strong>Recently Requested</strong> list (alongside a <strong>Recently Played</strong> list) that the whole band can see, not just whoever's holding the iPad. Both lists' retention window is adjustable in <span class="loc path">Settings → Quick Song</span> (1–24 months, default 3).</li>
       </ul>
 
-      <h3>Half-page turning &amp; autoscroll</h3>
+      <h3>Page turns &amp; autoscroll</h3>
+      <p>On a ChordPro chart, a page turn always lands on a line. The line you just played stays at the top, dimmed, and a thin rule shows where the new material starts. Both fade after about three seconds.</p>
       <p>Alongside a normal full-page turn, <strong>Half Page Down / Half Page Up</strong> moves half a page at a time — useful when a full turn jumps too far. Works across PDF, plain text, and ChordPro, in both Reader and Performance Mode.</p>
       <p><strong>Auto-Scroll</strong> scrolls the chart continuously at a set speed, toggling to <strong>Stop Auto-Scroll</strong> while running, with pause and resume mid-scroll.</p>
-      <p><span class="badge pro">Pro</span> — <span class="loc path">Autoscroll Settings…</span> lets you set a target <strong>duration</strong> instead of a raw speed (SureNotes works out the right speed from the actual content and your screen), save separate settings per song — a shared band-default plus your own optional personal override — with a configurable start delay before scrolling begins, and fully independent settings for portrait vs. landscape.</p>
-      <p><span class="badge pro">Pro</span> — turn on <strong>Pedal Controls Auto-Scroll</strong> in the scroll-control menu to repurpose your pedal's Next/Previous buttons for that song: start, pause, resume, and stop autoscroll instead of turning pages. It's off by default per song, so it only changes pedal behavior on songs where you've deliberately turned it on.</p>
+      <p><span class="loc path">Autoscroll Settings…</span> lets you set a target <strong>duration</strong> instead of a raw speed (SureNotes works out the right speed from the actual content and your screen), save separate settings per song — a shared band-default plus your own optional personal override — with a configurable start delay before scrolling begins, and fully independent settings for portrait vs. landscape.</p>
+      <p>Turn on <strong>Pedal Controls Auto-Scroll</strong> in the scroll-control menu to repurpose your pedal's Next/Previous buttons for that song: start, pause, resume, and stop autoscroll instead of turning pages. It's off by default per song, so it only changes pedal behavior on songs where you've deliberately turned it on.</p>
 
       <h3>Tap zones</h3>
       <span class="loc path">Settings → Tap Zones</span>
       <p>The screen is divided into left, center, and right tap zones. Center always toggles chrome. Adjust each side zone's width (10%–45% of the screen) with a live preview, or disable a zone entirely.</p>
-      <p><span class="badge pro">Pro</span> assigns a specific action — Previous Page, Next Page, or Toggle Chrome — to each zone independently, with entirely separate layouts for portrait and landscape, optional double-tap/long-press actions per zone, and <strong>Tap Zone Profiles</strong> to save and switch between whole configurations by name.</p>
+      <p>You can also assign a specific action — Previous Page, Next Page, or Toggle Chrome — to each zone, with entirely separate layouts for portrait and landscape, optional double-tap/long-press actions per zone, and <strong>Tap Zone Profiles</strong> to save and switch between whole configurations by name.</p>
 
       <h3>Metronome &amp; Count-In</h3>
       <span class="loc path">Performance Mode toolbar — Metronome Count-In</span>
@@ -776,7 +781,7 @@ footer.page-footer{
       <span class="loc path">Settings → Pedal Control Scheme</span>
       <p>Choose one next/previous key pair, applied identically across every chart type: Left/Right Arrow, Up/Down Arrow, Page Up/Page Down, or Space/Enter. A plain external keyboard's arrow keys work the same way automatically. This is a per-device setting — it belongs to the physical iPad your pedal is paired with, not to a band or show.</p>
 
-      <h3>Custom pedal buttons <span class="badge pro">Pro</span></h3>
+      <h3>Custom pedal buttons</h3>
       <span class="loc path">Settings → Custom Pedal Buttons</span>
       <p>If your pedal has extra buttons beyond next/previous, assign one directly to Toggle Auto-Scroll, Pause/Resume Auto-Scroll, Half Page Down, or Half Page Up — press the physical button once while assigning it, and SureNotes learns which signal it sends.</p>
 
@@ -792,7 +797,7 @@ footer.page-footer{
       <p>A three-minute timeout is short enough to fire between songs, which is why a cheap pedal can feel unreliable on stage while behaving perfectly at home. If you're gigging with one, a quick tap during a long intro or a spoken break keeps it awake — and if page turns matter to your show, a pedal with a 30-minute timeout is the real fix.</p>
       <div class="tip"><strong>Check this before blaming the app:</strong> if the first press after a quiet stretch does nothing but every press after that works instantly, that's pedal dormancy. If presses are missed <em>while</em> you're actively turning pages, that's something else — please <a href="/support">report it</a>.</div>
 
-      <h3>Pedal Profiles <span class="badge pro">Pro</span></h3>
+      <h3>Pedal Profiles</h3>
       <span class="loc path">Settings → Pedal Profiles</span>
       <p>A profile bundles your control scheme and custom button assignments together, so switching pedals or setups is one tap instead of reconfiguring each piece separately. Save your current setup as a new profile, tap a profile to activate it, or update the active one after tweaking things. Your existing setup becomes a profile named "Default" automatically the first time you open this. Switching is manual — a profile doesn't yet auto-apply itself for a specific band or show.</p>
     </section>
@@ -800,28 +805,94 @@ footer.page-footer{
     <section class="guide-section" id="backup">
       <p class="section-kicker">Your data</p>
       <h2>Backup &amp; Restore</h2>
-      <p class="section-intro">Since SureNotes is local-first, this is how you keep a second copy.</p>
+      <p class="section-intro">How to keep a second copy of your work.</p>
 
       <div class="feature">
-        <div class="feature-head"><h4>Export Backup</h4><span class="badge starter">Starter</span></div>
+        <div class="feature-head"><h4>Export Backup</h4></div>
         <span class="loc path">Settings → Backup</span>
-        <p>Saves your entire library — songs, setlists, shows, and every attached file — into a single file you can keep in Files, iCloud Drive, another cloud provider, or AirDrop to another device.</p>
+        <p>Saves your own library — songs, setlists, shows, and every attached file — into a single file you can keep in Files, iCloud Drive, another cloud provider, or AirDrop to another device.</p>
       </div>
       <div class="feature">
-        <div class="feature-head"><h4>Restore from Backup</h4><span class="badge starter">Starter</span></div>
+        <div class="feature-head"><h4>Restore from Backup</h4></div>
         <span class="loc path">Settings → Restore</span>
-        <p>Replaces everything currently in SureNotes with the contents of the chosen backup. This can't be undone, so it's meant for moving to a new device or recovering from a real problem — not a routine action.</p>
+        <p>Brings back songs, charts, setlists and shows that are in the backup but missing now. It doesn't remove anything you've added since, so use it to recover something lost or set up a new iPad, not to roll back to an earlier version. <strong>Your library changes the next time you open the app.</strong></p>
       </div>
-      <div class="tip"><strong>Do this regularly:</strong> because your library isn't backed up anywhere but where you put it yourself, export a backup on a schedule that matches how much you'd hate to lose — after adding a batch of new charts is a good habit.</div>
+      <div class="note"><strong>Bands you've joined aren't in your backup,</strong> because they belong to their owner. For ways to keep your own copy, see <a href="#leaving">Leaving or Handing On a Band</a>.</div>
+      <div class="tip"><strong>Do this regularly:</strong> after adding a batch of new charts is a good habit.</div>
     </section>
 
     <section class="guide-section" id="bands">
-      <p class="section-kicker">Your data</p>
+      <p class="section-kicker">Playing with others</p>
       <h2>Bands</h2>
-      <p class="section-intro">What a band is today, and what's changing.</p>
+      <p class="section-intro">Share a band, and everyone plays from the same book.</p>
 
-      <p>Right now, a <strong>band</strong> is a private, single-user data container — a way to keep more than one project's songs, setlists, and shows fully separate on your own iPad, synced across your own devices via your personal iCloud account. It is not yet a shared space other band members can log into and edit alongside you.</p>
-      <p>Real multi-person band collaboration — shared libraries, roles like Editor and Viewer, and a shared <strong>Band</strong> subscription tier — is planned but not yet available. See <a href="#whats-next">What's Next</a>.</p>
+      <h3>Sharing a band</h3>
+      <span class="loc path">Settings → Current Band → the band → Share…</span>
+      <p>Sharing sends an invitation through iCloud. Each person needs an iPad with SureNotes, signed in to iCloud. When they accept, the band appears beside their own bands, and nothing of theirs is mixed into it.</p>
+      <p>From then on, everyone works from the same songs, charts, setlists and shows. A change reaches the others as soon as both iPads are online; pull down on a list to check for changes right away. Charts can take a little longer to arrive than the songs they belong to.</p>
+
+      <h3>What each person can do</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th></th><th>Owner</th><th>Editor</th><th>View Only</th></tr>
+          <tr><td>Read everything and perform</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><td>Make their own personal marks</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><td>Change songs, setlists and shows</td><td>✓</td><td>✓</td><td>&mdash;</td></tr>
+          <tr><td>Make marks for the whole band</td><td>✓</td><td>✓</td><td>&mdash;</td></tr>
+          <tr><td>Invite or remove people and set roles</td><td>✓</td><td>&mdash;</td><td>&mdash;</td></tr>
+        </table>
+      </div>
+
+      <h3>Members</h3>
+      <span class="loc path">Settings → Current Band → the band → Members</span>
+      <p>The owner can give each person a label, such as “Dave — bass”, which everyone sees. It's worth doing, your own row included: Apple often doesn't share people's names, so without labels the list can read as a row of “Member”.</p>
+
+      <h3>What stays personal</h3>
+      <p>Font size, columns, transposition, stage lighting, tap zones, pedal setup and autoscroll can all be your own. A guitarist reading two columns and a singer reading large type can use the same chart.</p>
+
+      <h3>Backing tracks</h3>
+      <p>Audio files are large, so they stay on the iPad that added them unless someone chooses to share them. The owner can turn on sharing for the whole band under <span class="loc path">Members → Backing Tracks</span>. Turning it off later doesn't remove tracks already shared.</p>
+
+      <h3>How many people and bands</h3>
+      <ul class="plain">
+        <li><strong>15 bandmates</strong> in total across all the bands you own. Someone in two of your bands counts once, and you don't count.</li>
+        <li><strong>Five shared bands</strong> at a time, up to three of them your own.</li>
+        <li><strong>Bands you don't share</strong> are unlimited.</li>
+      </ul>
+      <p>If a sixteenth person joins, they can't stay unless you make room. After two days SureNotes takes them out of the band and leaves them a copy to read.</p>
+    </section>
+
+    <section class="guide-section" id="band-marks">
+      <p class="section-kicker">Playing with others</p>
+      <h2>Band Marks &amp; Your Own</h2>
+      <p class="section-intro">Every chart has two layers: the band's marks, and yours.</p>
+
+      <ul class="plain">
+        <li><strong>Band marks</strong> are for everyone. Use them for the arrangement: the cut, the repeat, the ending nobody remembers.</li>
+        <li><strong>Your own marks</strong> are never shown to anyone else. Use them for your part: a cue, a fingering, a breath.</li>
+      </ul>
+      <p>Choose <strong>Band</strong> or <strong>Mine</strong> in the menu when you add a mark. The button in the Reader toolbar chooses which marks you see: both, the band's, or just yours.</p>
+      <p>Marks you make for the band before sharing it will be there when your bandmates join, so you can prepare the book first.</p>
+
+      <h3>Who marked this?</h3>
+      <span class="loc path">Annotate → Who Marked This, then tap a mark</span>
+      <p>SureNotes tells you who added it. Some older marks have no name recorded and simply say they belong to the band.</p>
+    </section>
+
+    <section class="guide-section" id="leaving">
+      <p class="section-kicker">Playing with others</p>
+      <h2>Leaving or Handing On a Band</h2>
+      <p class="section-intro">What you keep, and how a band outlasts the person who started it.</p>
+
+      <h3>Leaving</h3>
+      <p>When you leave a band, you choose whether to keep a copy. The copy holds the songs, charts, setlists and shows as they were, along with your own marks. You can read it, perform from it and export it, but not change it. If you're removed from a band, you're told, and you keep a copy too. If you rejoin later, SureNotes offers to put your own marks back.</p>
+
+      <h3>Taking a band over</h3>
+      <span class="loc path">Settings → Current Band → the band → Take Ownership…</span>
+      <p>Any member can take a band on, for example when its leader moves on. SureNotes makes a full copy that belongs to you, and you invite everyone to it. The original isn't affected and still belongs to its owner.</p>
+
+      <h3>Sending music to someone outside the band</h3>
+      <p>Send a song, setlist, show or whole band as a single SureNotes file, by AirDrop, email or however you like. In someone else's band, you need to be an Editor to do this. The other person opens it in SureNotes and gets their own copy.</p>
     </section>
 
     <section class="guide-section" id="settings">
@@ -831,9 +902,10 @@ footer.page-footer{
       <div class="table-wrap">
         <table>
           <tr><th>Row</th><th>What it controls</th></tr>
+          <tr><td class="path">Support SureNotes</td><td>Leave an optional tip. See <a href="#tips">Free, with Tips</a>.</td></tr>
           <tr><td class="path">Appearance</td><td>System/Light/Dark for SureNotes' own interface — never affects how an imported chart looks. See <a href="#getting-started">Getting Started</a>.</td></tr>
           <tr><td class="path">Chart Appearance</td><td>Dimmed/Night preset customization. See <a href="#performance-mode">Performance Mode</a>.</td></tr>
-          <tr><td class="path">Current Band</td><td>Add, rename, switch, or delete a band. See <a href="#bands">Bands</a>.</td></tr>
+          <tr><td class="path">Current Band</td><td>Add, rename, switch, share, or delete a band. See <a href="#bands">Bands</a>.</td></tr>
           <tr><td class="path">My Part</td><td>Per-device preferred chart part. See <a href="#songs">Song Details</a>.</td></tr>
           <tr><td class="path">Transposing Instrument</td><td>Per-device ChordPro instrument key. See <a href="#chordpro">ChordPro Charts</a>.</td></tr>
           <tr><td class="path">Tap Zones</td><td>Screen tap-zone widths, actions, and profiles. See <a href="#performance-mode">Performance Mode</a>.</td></tr>
@@ -845,47 +917,17 @@ footer.page-footer{
           <tr><td class="path">Bulk Import Songs</td><td>CSV song import. See <a href="#library">Library &amp; Importing</a>.</td></tr>
           <tr><td class="path">Bulk Attach Charts</td><td>Batch chart attachment. See <a href="#library">Library &amp; Importing</a>.</td></tr>
           <tr><td class="path">Backup / Restore</td><td>Export and restore your whole library. See <a href="#backup">Backup &amp; Restore</a>.</td></tr>
-          <tr><td class="path">Plan</td><td>Subscription management. See <a href="#plans">Plans &amp; Pricing</a>.</td></tr>
           <tr><td class="path">About</td><td>Storage used, app version, and build number.</td></tr>
         </table>
       </div>
     </section>
 
-    <section class="guide-section" id="plans">
+    <section class="guide-section" id="tips">
       <p class="section-kicker">Reference</p>
-      <h2>Plans &amp; Pricing</h2>
-      <p class="section-intro">What each tier includes, and exactly where Starter's limits are.</p>
-
-      <div class="grid-2">
-        <div class="plan-card">
-          <h3>Starter</h3>
-          <div class="plan-price">Free</div>
-          <p style="max-width:none;color:var(--ink-soft);font-size:0.92rem;">No ads, no time limit — permanently free at this capacity.</p>
-          <ul>
-            <li>1 band</li>
-            <li>12 songs</li>
-            <li>Unlimited setlists, shows, charts per song, and backing tracks</li>
-            <li>Personal iCloud sync included</li>
-          </ul>
-        </div>
-        <div class="plan-card">
-          <h3>Pro</h3>
-          <div class="plan-price">$2.99<small>/mo</small></div>
-          <p style="max-width:none;color:var(--ink-soft);font-size:0.92rem;">or $24.99/year (about 30% less than paying monthly). Includes a 30-day full-Pro trial, which only starts when you actually hit a limit or try a Pro feature — never automatically.</p>
-          <ul>
-            <li>Unlimited songs and bands</li>
-            <li>Every feature marked <span class="badge pro">Pro</span> in this guide</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="plan-card soon" style="margin-top:16px;max-width:none;">
-        <h3>Band <span class="badge band">Coming soon</span></h3>
-        <div class="plan-price">$89.99<small>/yr for up to 5 members</small></div>
-        <p style="max-width:none;color:var(--ink-soft);font-size:0.92rem;">$109.99/year for up to 10 members. One member pays; invited bandmates get access without needing their own individual Pro subscription. Not yet available for purchase — part of the collaboration features described in <a href="#whats-next">What's Next</a>.</p>
-      </div>
-
-      <div class="note" style="margin-top:24px;"><strong>Nothing is ever deleted, even if you go over these limits.</strong> If a Pro subscription ends and your account is over 1 band or 12 songs, you get a 30-day grace period at full functionality first — plenty of room for a lapsed payment to get sorted out before it affects anything. After that, if you're still over the limit, your library stays fully intact and viewable (search, view charts in Reader, export, and delete all keep working) but creating anything new, editing, and Show Performance Mode become unavailable until you're back under the limit or Pro is restored — either one brings everything back immediately, with nothing lost.</div>
+      <h2>Free, with Tips</h2>
+      <p class="section-intro">Everyone gets the whole app.</p>
+      <p>SureNotes was developed by a musician, for musicians. If it helps you on stage, you can leave a tip: tap <strong>Tip</strong> at the top of Library, Setlists or Shows, or the card at the top of Settings. Tip as often as you like, or never. Tips don't unlock anything, and there's no subscription.</p>
+      <p>It's looked after by one person, so help and updates come as time allows.</p>
     </section>
 
     <section class="guide-section" id="troubleshooting">
@@ -897,32 +939,19 @@ footer.page-footer{
         <dt>A file from Google Drive (or another cloud provider) shows greyed out or won't open in a file picker.</dt>
         <dd>This is almost always a brief sync delay on the cloud provider's side, not a problem with your file — wait about a minute and try again. If it's still stuck after that, restart your iPad; that clears a stuck system file-provider connection, which is the standard fix across every app, not something specific to SureNotes.</dd>
 
-        <dt>I cancelled a Pro subscription — did I lose anything?</dt>
-        <dd>No, nothing is ever deleted. If your account is still within Starter's limits (1 band, 12 songs), everything just keeps working as Starter. If you're over the limit, you get a 30-day grace period at full functionality before editing and Performance Mode pause — see <a href="#plans">Plans &amp; Pricing</a> for the details.</dd>
-
         <dt>Does SureNotes work without an internet connection?</dt>
         <dd>Yes — that's the point of Preflight (see <a href="#shows">Shows</a>): it confirms every file a show needs is already downloaded to your iPad before you're relying on it, so a bad venue Wi-Fi signal doesn't become a problem mid-set.</dd>
 
-        <dt>Can two band members edit the same show together right now?</dt>
-        <dd>Not yet — see <a href="#bands">Bands</a> and <a href="#whats-next">What's Next</a>.</dd>
+        <dt>Can two band members work on the same show?</dt>
+        <dd>Yes, if they're the owner or an Editor of a shared band — see <a href="#bands">Bands</a>. A set already attached to a show keeps its song order until someone chooses <strong>Update from Setlist</strong>.</dd>
 
         <dt>I moved to a new iPad. How do I bring my library over?</dt>
         <dd>If both devices are signed into the same iCloud account, your library syncs automatically. Otherwise, export a backup on the old device and restore it on the new one — see <a href="#backup">Backup &amp; Restore</a>.</dd>
       </dl>
     </section>
 
-    <section class="guide-section" id="whats-next">
-      <p class="section-kicker">Reference</p>
-      <h2>What's Next</h2>
-      <p class="section-intro">Announced, in-progress, or planned work — kept honest and short.</p>
-
-      <ul class="plain">
-        <li><strong>Band collaboration</strong> — a real shared workspace: a shared library, setlists, and shows across band members, with roles like Editor and Viewer, and the <span class="badge band">Band</span> subscription tier to go with it.</li>
-      </ul>
-    </section>
-
     <footer class="page-footer">
-      <p>SureNotes for iPad. This guide covers the current shipping version of the app.</p>
+      <p>SureNotes for iPad. </p>
       <p><a href="/">Home</a> &middot; <a href="/support">Support</a> &middot; <a href="/privacy">Privacy Policy</a> &middot; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
       <a class="back-to-top" href="#welcome">↑ Back to top</a>
     </footer>
